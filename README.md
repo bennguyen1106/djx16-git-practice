@@ -1,3 +1,5 @@
-Ben Nguyen
+djx16 Ben Nguyen
 Rock Climbing
-Coursee Goal: Master Git workflows
+Course Goal: Master Git workflows
+
+
